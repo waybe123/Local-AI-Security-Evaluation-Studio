@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Local AI Security Evaluation Studio</title><link rel=stylesheet href=style.css>
+<main><header><div class=row><svg width="52" height="56" viewBox="0 0 52 56"><path fill="var(--accent)" d="M26 1L50 10V28Q47 45 26 55Q5 45 2 28V10Z"/><path d="M16 27L24 35L37 19" stroke="var(--bg)" stroke-width="5" fill="none"/></svg><div><b>Security Evaluation Studio</b><br><small>LOCAL AI　 /　 CONTROLLED LAB</small></div></div><span id=status role=status>● Offline evaluation</span><button id=quit>Exit studio</button></header>
+<nav></nav><div class=row><h1></h1><select aria-label="Saved run" id=history></select></div>
+<div class=panel id=runner>
+<div class=row><select aria-label=Model id=model><option value=qwen>Qwen2.5 · 0.5B<option value=smol>SmolLM2 · 135M<option value=both>Both sequentially</select><select aria-label=Device id=device><option>CPU<option>GPU</select><select aria-label=Configuration id=profile><option>Compare all<option>Baseline<option>Input<option>Output<option>Permissions<option>Combined<option>Custom</select><select id=category aria-label=Category><option>All categories</select><button id=start class=primary>▶ Run evaluation</button><button id=stop disabled>Stop</button></div><progress id=progress value=0 max=1></progress></div>
+<section hidden id=layers class=panel><h2>Custom guardrails</h2></section>
+<section hidden id=settings class=panel><label>Inference seed<input id=seed type=number value=42 min=0 max=2147483647></label> <button id=clear>Clear stored runs</button></section>
+<div id=view></div></main><script src=guard.js></script><script src=ui.js></script></html>

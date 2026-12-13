@@ -1,0 +1,7 @@
+*.exe
+*.zip
+*.gguf
+node_modules/
+runtime/
+models/
+*.log
